@@ -17,3 +17,14 @@ etcd запущен на мастере. В качестве CNI использ�
 **Flannel:**
 
 ![flannel](https://github.com/ryltsevavikyla-coder/kubernetes_7/blob/main/Screenshot%202026-12-14%20152115.png)
+
+
+### Подготовленные виртуальные машины
+
+![vms](https://github.com/ryltsevavikyla-coder/kubernetes_7/blob/main/Screenshot%202026-12-14%20154054.png)
+
+- **ubuntu** — master (запущен)
+- **k8s-worker-1** — worker
+- **k8s-worker-2** — worker
+- **k8s-worker-3** — worker
+- **k8s-worker-4** — worker
