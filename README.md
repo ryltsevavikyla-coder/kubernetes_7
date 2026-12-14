@@ -23,7 +23,7 @@ etcd запущен на мастере. В качестве CNI использ�
 
 ![vms](https://github.com/ryltsevavikyla-coder/kubernetes_7/blob/main/Screenshot%202026-12-14%20154054.png)
 
-- **ubuntu** — master (запущен)
+- **ubuntu** — master 
 - **k8s-worker-1** — worker
 - **k8s-worker-2** — worker
 - **k8s-worker-3** — worker
